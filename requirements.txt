@@ -1,0 +1,13 @@
+
+---
+
+## 📌 requirements.txt
+
+```txt
+tensorflow
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyterlab
